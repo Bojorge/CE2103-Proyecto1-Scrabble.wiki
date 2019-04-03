@@ -14,8 +14,7 @@ Yo como usuario quiero:
 
 .
 
-## ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se
-vea un desarrollo incremental
+## ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
 
 .
 
