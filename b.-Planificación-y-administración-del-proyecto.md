@@ -42,7 +42,11 @@ Crear y leer archivos para manejar los datos durante cada partida
 Crear la lógica del juego
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
+
 Manuel >>> Tarea #1
+
 Aaron >>> Tarea #2
+
 Adrian >>> Tarea #3
+
 Geron >>> Tarea #4
