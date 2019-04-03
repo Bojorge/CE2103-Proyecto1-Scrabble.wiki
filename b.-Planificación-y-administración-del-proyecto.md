@@ -36,8 +36,7 @@ Crear la interfaz gráfica
 3. una cantidad de fichas al inicio para comenzar a jugar
 Crear y leer archivos para manejar los datos durante cada partida
 
-
-   TAREA #4
+  TAREA #4
 
 4. que el valor de las fichas varíe de acuerdo a ciertas condiciones para hacer mas entretenido el juego
 Crear la lógica del juego
