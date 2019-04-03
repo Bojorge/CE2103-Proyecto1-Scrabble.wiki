@@ -8,21 +8,21 @@ frecuencia valen menos.
 
 La cantidad de fichas por letra y puntaje es:
 
-● 2 fichas en blanco (0 puntos)
+   ● 2 fichas en blanco (0 puntos)
 
-● 1 punto​: ​A​ ×12, ​E​ ×12, ​O​ ×9, ​I​ ×6, ​S​ ×6, ​N​ ×5, ​L​ ×4, ​R​ ×5, ​U​ ×5, ​T​ ×4
+   ● 1 punto​: ​A​ ×12, ​E​ ×12, ​O​ ×9, ​I​ ×6, ​S​ ×6, ​N​ ×5, ​L​ ×4, ​R​ ×5, ​U​ ×5, ​T​ ×4
 
-● 2 puntos​: ​D​ ×5, ​G​ ×2
+   ● 2 puntos​: ​D​ ×5, ​G​ ×2
 
-● 3 puntos​: ​C​ ×4, ​B​ ×2, ​M​ ×2, ​P​ ×2
+   ● 3 puntos​: ​C​ ×4, ​B​ ×2, ​M​ ×2, ​P​ ×2
 
-● 4 puntos​: ​H​ ×2, ​F​ ×1, ​V​ ×1, ​Y​ ×1
+   ● 4 puntos​: ​H​ ×2, ​F​ ×1, ​V​ ×1, ​Y​ ×1
 
-● 5 puntos​: ​CH​ ×1, ​Q​ ×1
+   ● 5 puntos​: ​CH​ ×1, ​Q​ ×1
 
-● 8 puntos​: ​J​ ×1, ​LL​ ×1, ​Ñ​ ×1, ​RR​ ×1, ​X​ ×1
+   ● 8 puntos​: ​J​ ×1, ​LL​ ×1, ​Ñ​ ×1, ​RR​ ×1, ​X​ ×1
 
-● 10 puntos​: ​Z​ ×1,
+   ● 10 puntos​: ​Z​ ×1,
 
 El cliente es una aplicación de escritorio. Muestra una ventana inicial en laque el jugador puede crear un nuevo juego en el servidor (especificando cuántas personas pueden jugar) o unirse a un juego existente. Cuando se crea
 un nuevo juego, se genera un código de 6 dígitos que se puede compartir con otras personas para que se unan. Si un jugador trata de unirse a un juego con el máximo de personas, se muestra un error. Al unirse a un juego, se debe especificar también el nombre del jugador.
