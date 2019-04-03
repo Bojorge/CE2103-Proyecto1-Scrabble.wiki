@@ -7,6 +7,7 @@ reemplazar letras). Según su frecuencia de aparición, las letras tienen más o
 frecuencia valen menos.
 
 La cantidad de fichas por letra y puntaje es:
+
 ● 2 fichas en blanco (0 puntos)
 
 ● 1 punto​: ​A​ ×12, ​E​ ×12, ​O​ ×9, ​I​ ×6, ​S​ ×6, ​N​ ×5, ​L​ ×4, ​R​ ×5, ​U​ ×5, ​T​ ×4
