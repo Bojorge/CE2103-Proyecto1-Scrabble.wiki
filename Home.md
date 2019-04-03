@@ -7,10 +7,10 @@ Algoritmos y Estructuras de Datos II (CE 2103)
 Primer Semestre 2019
 
 ### Estudiantes:
-Gerom Watson
+Gerom Watson - 2017168284
 
-Aaron
+Aaron - 2018232037
 
 Adrian
 
-Manuel Bojorge
+Manuel Bojorge - 2016093626
