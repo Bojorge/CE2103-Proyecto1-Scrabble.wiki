@@ -1,4 +1,4 @@
-### Listas anidadas
+### Listas Enlazadas
 Para el manejo datos, en el proyecto no se podían utilizar, ni listas de C++ ni arrays, por lo tanto era necesario hacer y utilizar listas anidadas para las principales clases y funciones del juego. Para poder hacer funcionar una lista con nodos conectados, es necesario primero crear una clase lista, la cual contienen como atrubuto un "Inicio", este es un objeto tipo Nodo, los nodos tendran en sus atrubutos data y next, data es el dato el cual la lista esta manejando, y next es el seiguiente nodo en la lista. Para no crear clase lista y nodo de un tipo de objeto especifico, se pueden hacer clases de tipo genérico, a la hora de contruir la lista, se le asigna un tipo de objeto que va a manejar la lista. En este proyecto, las listas son necesarias para guardar a los jugadores en cola, para mantener las letras que no se han usado o repartido, entre otras funciones.
 Además, la matriz la cual representa el tablero, esta creada por medio de listas anidadas dentro de una lista que también es enlazada, a esta se le agregaron funciones básica para que el juego sea funcional. 
 
