@@ -38,14 +38,14 @@
 
 4. Manuel Bojorge:
      -  Conexion entre el cliente y el servidor
-###  - Paquetes:
+  - Paquetes:
         - servidor:
-   ###    - Clases:
+          - Clases:
             - TCPserver
             - ArchivoTexto
             - Serial
 
- ###     - cliente:
+        - cliente:
            - Clases:
              - TCPclient
              - ArchivoTexto
