@@ -14,7 +14,7 @@
   [Descomposicion de User Story](https://drive.google.com/open?id=1whOhoekYrlh8ViBWblorMJQ5eXHOLzPZ)
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
-
+.
 1. Gerom:
      -  
   - Clases:
