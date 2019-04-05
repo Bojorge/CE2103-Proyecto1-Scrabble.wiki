@@ -15,10 +15,31 @@
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
-Manuel >>> Tarea #1
+1. Gerom:
+     -  
+  - Clases:
+     - 
 
-Aaron >>> Tarea #2
+  - Objetivos Generales:
+    -
+2. Aaron:
+     -  
+  - Clases:
+     - 
 
-Adrian >>> Tarea #3
+  - Objetivos Generales:
+    -
+3. Adrián:
+     -  
+  - Clases:
+     - 
 
-Geron >>> Tarea #4
+  - Objetivos Generales:
+    -
+4. Manuel:
+     -  
+  - Clases:
+     - 
+
+  - Objetivos Generales:
+    -
