@@ -15,28 +15,28 @@
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
-1. Gerom:
+1. Gerom Watson:
      -  Cosas que hace
   - Clases:
      - clase1
   - Objetivos Generales:
     - Objetivo 1
 
-2. Aaron:
+2. Aaron Retana:
      - Cosas que hace 
   - Clases:
      - Clase 1
   - Objetivos Generales:
     - Objetivo 1
 
-3. Adrián:
+3. Adrián Trejos:
      -  Cosas que hace
   - Clases:
      - Clase 1
   - Objetivos Generales:
     - Objetivo 1
 
-4. Manuel:
+4. Manuel Bojorge:
      -  Cosas que hace
   - Clases:
      - Clase 1
