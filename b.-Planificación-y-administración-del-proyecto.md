@@ -3,7 +3,7 @@
 
 
 ## ➔ Distribución de historias de usuario por criticalidad
-![https://drive.google.com/open?id=1iTjnMYHMuhgINAFtyWjYHgDA14CtiiHl](Historias de Usuario por Criticalidad)
+[Historias de Usuario por Criticalidad](https://drive.google.com/open?id=1iTjnMYHMuhgINAFtyWjYHgDA14CtiiHl)
 
 
 ## ➔ Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
