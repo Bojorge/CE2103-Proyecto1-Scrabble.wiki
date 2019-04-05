@@ -37,9 +37,20 @@
     - Objetivo 1
 
 4. Manuel Bojorge:
-     -  Cosas que hace
-  - Clases:
-     - Clase 1
+     -  Conexion entre el cliente y el servidor
+ ###  - Paquetes:
+        - servidor:
+   ###    - Clases:
+            - TCPserver
+            - ArchivoTexto
+            - Serial
 
-  - Objetivos Generales:
-    - Objetetivo 1
+        - cliente:
+          - Clases:
+            - TCPclient
+            - ArchivoTexto
+            - Serial
+
+
+  - Objetivos Generales: 
+    - Lograr el intercambio de informacion entre ambas aplicaciones
