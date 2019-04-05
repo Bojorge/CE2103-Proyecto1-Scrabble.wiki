@@ -41,16 +41,16 @@
   - Paquetes:
 
         - servidor:
-          - Clases:
-            - TCPserver
-            - ArchivoTexto
-            - Serial
+           - Clases:
+               - TCPserver
+               - ArchivoTexto
+               - Serial
 
         - cliente:
            - Clases:
-             - TCPclient
-             - ArchivoTexto
-             - Serial
+               - TCPclient
+               - ArchivoTexto
+               - Serial
 
 
   - Objetivos Generales: 
