@@ -16,29 +16,30 @@
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
 1. Gerom:
-     -  Objetivo
+     -  Cosas que hace
   - Clases:
      - clase1
   - Objetivos Generales:
     - Objetivo 1
+
 2. Aaron:
-     -  
+     - Cosas que hace 
   - Clases:
-     - 
-
+     - Clase 1
   - Objetivos Generales:
-    -
+    - Objetivo 1
+
 3. Adrián:
-     -  
+     -  Cosas que hace
   - Clases:
-     - 
-
+     - Clase 1
   - Objetivos Generales:
-    -
+    - Objetivo 1
+
 4. Manuel:
-     -  
+     -  Cosas que hace
   - Clases:
-     - 
+     - Clase 1
 
   - Objetivos Generales:
-    -
+    - Objetetivo 1
