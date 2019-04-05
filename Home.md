@@ -9,8 +9,8 @@ Primer Semestre 2019
 ### Estudiantes:
 Gerom Watson - 2017168284
 
-Aaron - 2018232037
+Aaron Retana- 2018232037
 
-Adrian - 2018227322
+Adrian Trejos- 2018227322
 
 Manuel Bojorge - 2016093626
