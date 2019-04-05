@@ -15,13 +15,12 @@
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
-1. Gerom:\
-     -  
-  - Clases:\
-     - 
-
-  - Objetivos Generales:\
-    -
+1. Gerom:
+     -  Objetivo
+  - Clases:
+     - clase1
+  - Objetivos Generales:
+    - Objetivo 1
 2. Aaron:
      -  
   - Clases:
