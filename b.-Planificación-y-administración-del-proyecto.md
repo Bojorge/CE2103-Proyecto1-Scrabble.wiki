@@ -15,28 +15,28 @@
 
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
-1. Gerom Watson:
+### 1. Gerom Watson:
      -  Cosas que hace
   - Clases:
      - clase1
   - Objetivos Generales:
     - Objetivo 1
 
-2. Aaron Retana:
+### 2. Aaron Retana:
      - Cosas que hace 
   - Clases:
      - Clase 1
   - Objetivos Generales:
     - Objetivo 1
 
-3. Adrián Trejos:
+### 3. Adrián Trejos:
      -  Cosas que hace
   - Clases:
      - Clase 1
   - Objetivos Generales:
     - Objetivo 1
 
-4. Manuel Bojorge:
+### 4. Manuel Bojorge:
      -  Conexion entre el cliente y el servidor
   - Paquetes:
 
