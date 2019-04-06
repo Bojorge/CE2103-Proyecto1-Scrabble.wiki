@@ -35,7 +35,7 @@
      - datos
      - Conecciones
   - Objetivos Generales:
-    - Hacer interfaz grafica del menu y del tablero del juego, ademas de la logica de posicionamiento de letras en el. Coneccion y serializacion. 
+    - Hacer interfaz grafica del menu y del tablero del juego, ademas de la logica de posicionamiento de letras en el. Coneccion y serializacion.Drag and drop de las letras en el tablero.
 
 ### 3. Adrián Trejos:
      -  Logica del servidor y cliente
