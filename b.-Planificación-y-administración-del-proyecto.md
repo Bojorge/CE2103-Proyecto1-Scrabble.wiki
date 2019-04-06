@@ -28,11 +28,14 @@
     - Programar las funciones básicas del servidor, entre ellas serializar, encontrar palabras en la matriz, verificar   palabras, asignar puntajes, entre otras funciones generales.
 
 ### 2. Aaron Retana:
-     - Cosas que hace 
+     - Interaz gráfica, menúy almacenamiento de datos.
   - Clases:
-     - Clase 1
+     - interfaz
+     - menu
+     - datos
+     - Conecciones
   - Objetivos Generales:
-    - Objetivo 1
+    - Hacer interfaz grafica del menu y del tablero del juego, ademas de la logica de posicionamiento de letras en el. Coneccion y serializacion. 
 
 ### 3. Adrián Trejos:
      -  Logica del servidor y cliente
