@@ -16,11 +16,16 @@
 ## ➔ Asignación de tareas a cada miembro del equipo.
 
 ### 1. Gerom Watson:
-     -  Cosas que hace
+     -  Logica del servidor y cliente
   - Clases:
-     - clase1
+     - Partida
+     - Matriz
+     - Jugador
+     - Lista Palabras
+     - Lista / Nodo
+     - Lista T / NodoT
   - Objetivos Generales:
-    - Objetivo 1
+    - Programar las funciones básicas del servidor, entre ellas serializar, encontrar palabras en la matriz, verificar   palabras, asignar puntajes, entre otras funciones generales.
 
 ### 2. Aaron Retana:
      - Cosas que hace 
@@ -30,11 +35,16 @@
     - Objetivo 1
 
 ### 3. Adrián Trejos:
-     -  Cosas que hace
+     -  Logica del servidor y cliente
   - Clases:
-     - Clase 1
+     - Partida
+     - Matriz
+     - Jugador
+     - Lista Palabras
+     - Lista / Nodo
+     - Lista T / NodoT
   - Objetivos Generales:
-    - Objetivo 1
+    - Programar las funciones básicas del servidor, entre ellas serializar, encontrar palabras en la matriz, verificar   palabras, asignar puntajes, entre otras funciones generales.
 
 ### 4. Manuel Bojorge:
      -  Conexion entre el cliente y el servidor
